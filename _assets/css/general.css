@@ -21,6 +21,7 @@ footer { background-color: var(--foreground); * { color: var(--background); } }
 
 /* HEADER */
 header {
+  img { height: 3.25rem; }
   nav {
     text-transform: uppercase;
 
@@ -174,6 +175,7 @@ hr {
 
 
 footer {
+  img { height: 3.25rem; }
   padding: 4.25rem 0 1rem;
   .ceg-info {
     img { height: 2.625rem; margin-inline: auto; }
